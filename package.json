@@ -1,0 +1,22 @@
+{
+  "name": "search_modal",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/saksitphoomkhams/efinanaceThai.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/saksitphoomkhams/efinanaceThai/issues"
+  },
+  "homepage": "https://github.com/saksitphoomkhams/efinanaceThai#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.5.0"
+  }
+}
